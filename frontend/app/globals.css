@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 36 33% 97%;
+  --foreground: 220 20% 18%;
+  --card: 0 0% 100%;
+  --border: 30 15% 85%;
+  --primary: 17 78% 44%;
+  --muted: 36 25% 92%;
+}
+
+body {
+  background: radial-gradient(circle at top right, #f8e9dc, #f6f4ef 45%, #f3efe6 100%);
+  color: hsl(var(--foreground));
+  min-height: 100vh;
+}
